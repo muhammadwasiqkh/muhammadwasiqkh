@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi there, I'm Muhammad Wasiq 👋
 
-<!--
-**muhammadwasiqkh/muhammadwasiqkh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a passionate **Frontend Developer** from Pakistan, specializing in building high-performance, visually stunning web applications using the modern JavaScript ecosystem.
 
-Here are some ideas to get you started:
+### 🛠️ Tech Stack
+- **Frontend:** React.js, Next.js, Tailwind CSS, HTML5, CSS3, JavaScript (ES6+)
+- **Design:** UI/UX Principles, Responsive Design
+- **Tools:** Git, GitHub, VS Code
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔭 Currently Working On
+- Developing scalable production apps at **ENDEVSOLS**.
+- Enhancing my skills in specialized React patterns and performance optimization.
+
+### 📫 How to reach me:
+- **LinkedIn:** [Your LinkedIn Profile Link]
+- **Email:** [Your Professional Email]
+
+---
+![Wasiq's GitHub Stats](https://github-readme-stats.vercel.app/api?username=muhammadwasiqkh&show_icons=true&theme=tokyonight)
